@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claude Learning — UI Sample</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1 id="greeting">Hello, friend!</h1>
+    <p class="subtitle">Type your name and watch the greeting update.</p>
+
+    <label for="nameInput" class="visually-hidden">Your name</label>
+    <input id="nameInput" type="text" placeholder="Your name" autocomplete="off" />
+
+    <div class="counter">
+      <button id="decrementBtn" aria-label="Decrement">−</button>
+      <span id="countValue" aria-live="polite">0</span>
+      <button id="incrementBtn" aria-label="Increment">+</button>
+    </div>
+
+    <button id="resetBtn" class="reset">Reset</button>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
